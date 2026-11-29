@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "System_update_2026-11-29__________________________";
+    system.nixos.label = "Update_tack_resolver______________________________";
   };
 }
