@@ -3,9 +3,9 @@
     "type": "github",
     "owner": "ryantm",
     "repo": "agenix",
-    "rev": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
-    "narHash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U=",
-    "lastModified": 1792507013
+    "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
+    "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
+    "lastModified": 1795823210
   },
   "flake-parts": {
     "type": "github",
@@ -27,9 +27,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
-    "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
-    "lastModified": 1795748630
+    "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+    "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+    "lastModified": 1795827905
   },
   "import-tree": {
     "type": "github",
@@ -51,9 +51,9 @@
     "type": "github",
     "owner": "epireyn",
     "repo": "niri-flake",
-    "rev": "e2cfca03df5dba790c5d8b5380729733b81fd2a8",
-    "narHash": "sha256-pOn6cRjOYu1Z4KnKqRd1uJ6i3xZYkOTZ4W9yyMCqh1g=",
-    "lastModified": 1795803208
+    "rev": "b10354f528d96c8c37083c89d494e1f2de15527f",
+    "narHash": "sha256-YIxneN0JU9lN0uUFB7wXAZQCFrnFknqElFk5f+THxx0=",
+    "lastModified": 1795911761
   },
   "nix-ld": {
     "type": "github",
@@ -75,9 +75,9 @@
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-    "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
-    "lastModified": 1795234589
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+    "lastModified": 1795761588
   },
   "nixpkgs-mesa": {
     "type": "github",
@@ -91,24 +91,24 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "5b31ff946309736077f0c4ee23bb85d0a0a1c181",
-    "narHash": "sha256-CiSQ3/bsP5gXG2SQzOgwhqwl9MkBRhQQqJd3YmpaYL4=",
-    "lastModified": 1795502373
+    "rev": "2ced669bc364aaadc953d5891c0d3edb6f521a00",
+    "narHash": "sha256-Gja9/QSid9d+cZFxkfouWo1V75Sm04sSFXQ9ZpwERXs=",
+    "lastModified": 1795745122
   },
   "rust-overlay": {
     "type": "github",
     "owner": "oxalica",
     "repo": "rust-overlay",
-    "rev": "8771c4aba509d6efb8bf376fd8cb657cce52b013",
-    "narHash": "sha256-gvke5rg5P9S2TAXdOASCqEPc/OdvPKaHIGoMlbYLJ/E=",
-    "lastModified": 1795689650
+    "rev": "2218bb2a9ebb59adb5280d7be8e67ac792d26a01",
+    "narHash": "sha256-B/eSq/sL/JDRiuIJ9gm/SbcbWR+e637Rq1VoD1mBy84=",
+    "lastModified": 1795946696
   },
   "wezterm": {
     "type": "github",
     "owner": "wezterm",
     "repo": "wezterm",
-    "rev": "1026152aa1e6ed6f98e6dc73eda2a98a5c0ef575",
-    "narHash": "sha256-SJ2b4THJ+pBvJdF+ZjXE9QSCkiNst+6WSh+jb/MDVXo=",
-    "lastModified": 1795767011
+    "rev": "55770be5a95c7fc2ec08babb0574501e7da8f9ab",
+    "narHash": "sha256-9KjAd1qUUc3qoaID42ibkNvIJooa1MTBedbSOYREy0s=",
+    "lastModified": 1795945884
   }
 }

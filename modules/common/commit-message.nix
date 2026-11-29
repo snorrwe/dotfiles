@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Fix_discord_app-id________________________________";
+    system.nixos.label = "System_update_2026-11-29__________________________";
   };
 }
