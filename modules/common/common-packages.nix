@@ -34,6 +34,9 @@
             swaylock
             brightnessctl
             gradia
+            # run gui apps over ssh
+            # usage: waypipe ssh ...
+            waypipe
           ]
         )
         ++ optionals features.enableGamedev [
