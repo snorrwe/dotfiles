@@ -15,6 +15,7 @@
         ${pkgs.just}/bin/just --completions zsh > "$out/share/zsh/site-functions/_just"
         ${pkgs.watchexec}/bin/watchexec --completions zsh > "$out/share/zsh/site-functions/_watchexec"
         ${config.programs.atuin.package}/bin/atuin gen-completions --shell zsh > "$out/share/zsh/site-functions/_atuin"
+        ${config.programs.sesh.package}/bin/sesh completion zsh > "$out/share/zsh/site-functions/_sesh"
       '';
     in
     {
@@ -91,10 +92,6 @@
             typeset -U path
             setopt CORRECT
             bindkey -v
-
-            if (( $+commands[sesh] )); then
-              eval "$(sesh completion zsh)"
-            fi
 
             function lg {
               export LAZYGIT_NEW_DIR_FILE=~/.lazygit/newdir
