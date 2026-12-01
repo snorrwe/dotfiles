@@ -18,9 +18,6 @@
           builtins.readFile ./scripts/wezterm-open-tailscale-ssh
         ))
         (writeScriptBin "obsidian-link-notes" (builtins.readFile ./scripts/obsidian-link-notes))
-        (writeScriptBin "obsidian-maintain-subtask-contexts" (
-          builtins.readFile ./scripts/obsidian-maintain-subtask-contexts
-        ))
         (writeScriptBin "mk-flake-envrc" (builtins.readFile ./scripts/mk-flake-envrc))
         (writeScriptBin "setup-workspace" (builtins.readFile ./scripts/setup-workspace))
         (writeScriptBin "distrobox-list-exports" (builtins.readFile ./scripts/distrobox-list-exports))

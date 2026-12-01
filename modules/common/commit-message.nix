@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Add_bitwarden-cli_________________________________";
+    system.nixos.label = "Remove_tasknotes__________________________________";
   };
 }
