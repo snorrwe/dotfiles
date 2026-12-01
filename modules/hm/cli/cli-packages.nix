@@ -13,6 +13,7 @@
       units
       unzip
       zip
+      bitwarden-cli
     ];
   };
 }
