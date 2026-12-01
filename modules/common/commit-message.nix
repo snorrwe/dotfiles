@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Add_sesh_to_completions___________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
