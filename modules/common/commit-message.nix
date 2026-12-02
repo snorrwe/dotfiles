@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Remove_tasknotes__________________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
