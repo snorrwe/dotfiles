@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Remove_kache_from_darwin_home_____________________";
+    system.nixos.label = "System_update_2026-12-05__________________________";
   };
 }
