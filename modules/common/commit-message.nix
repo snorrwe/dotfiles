@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Add_gotmpl.nvim___________________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
