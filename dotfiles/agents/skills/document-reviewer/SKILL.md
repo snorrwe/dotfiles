@@ -24,20 +24,28 @@ Review only by default. Edit documentation or comments only when asked to fix th
 
 ## Deliver findings
 
-Use all four headings below. Write one bullet per finding and write `None` under each empty heading. State the scope you checked so a clean review is distinguishable from a skipped one. Report irrelevant change narration and reasoning-trail comments under verified errors and omissions.
+Start with a short statement of the scope you checked so a clean review is distinguishable from a skipped one. Use the four headings below in order. Number findings continuously across headings, starting at 1, and write `None` under each empty heading. Report irrelevant change narration and reasoning-trail comments under verified errors and omissions.
 
-```markdown
+Start each finding with a short description for the reader, then give its location and evidence or limitation. Follow it with a standalone, copy-pasteable agent prompt in a fenced `text` block. Include the relevant paths or sections, evidence references, and the next action so the prompt works without the review. Match the action to the group:
+
 ## Verified errors and omissions
-- `path:line` or section — what is wrong. Evidence: code, doc, config, test, or revision. Fix: smallest useful correction.
+
+Explain what is wrong and cite the code, doc, config, test, or revision that verifies it. The prompt should request the smallest useful documentation or comment correction, not a runtime change.
 
 ## Code–intent mismatches
-- `path:line` — doc requires X, code does Y. Evidence: supporting doc and code references. Next step: investigate the implementation in the affected component.
+
+State what the doc requires and what the code does, with references to both. The prompt should request investigation and ask the agent to report the discrepancy without changing code or rewriting the requirement.
 
 ## Unverified rationale
-- `path:line` — claim. Searched: relevant docs, blame, commit, or PR. Result: missing or inconclusive. Next step: confirm with a source that establishes intent.
+
+State the claim, what was searched, and why the evidence was inconclusive. The prompt should request confirmation from a source that establishes intent, without guessing or deleting the claim.
 
 ## Docs and comments not checked
-- Path, section, comment, or target revision — what could not be checked and why.
-```
+
+Name the path, section, comment, or target revision and explain why it could not be checked. The prompt should request the missing check and tell the agent to report any remaining blocker.
+
+## Batch prompt
+
+If there are findings, end with one fenced `text` block that an agent can use without the review. Include all findings by number, with their locations, evidence or limitations, and requested actions. Keep verified fixes distinct from investigation and follow-up; do not turn unresolved findings into edit instructions. Omit this section if all four groups are empty.
 
 In fix mode, correct verified errors and omissions in documentation and comments, and remove irrelevant change narration and reasoning-trail comments, leaving a current-state statement in place. Report unresolved rationale and implementation–intent mismatches instead of guessing or changing code.
