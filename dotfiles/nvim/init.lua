@@ -59,19 +59,30 @@ vim.opt.diffopt = "filler,internal,closeoff,algorithm:histogram,context:5,linema
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
 vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
 
--- wgsl
-local wgsl_group = vim.api.nvim_create_augroup("wgsl", { clear = true })
-vim.api.nvim_create_autocmd({ "BufRead", "BufNewFile", "VimEnter" }, {
+-- set filetypes for formats not recognized out of the box for some reason
+local function set_filetype(args)
+    local group = vim.api.nvim_create_augroup(args.name, { clear = true })
+    vim.api.nvim_create_autocmd({ "BufRead", "BufNewFile", "VimEnter" }, {
+        pattern = args.pattern,
+        group = group,
+        command = "set ft=" .. args.ft,
+    })
+end
+
+set_filetype({
+    name = "wgsl",
     pattern = { "*.wgsl" },
-    group = wgsl_group,
-    command = "set ft=wgsl",
+    ft = "wgsl",
 })
--- templ
-local templ_group = vim.api.nvim_create_augroup("templ", { clear = true })
-vim.api.nvim_create_autocmd({ "BufRead", "BufNewFile", "VimEnter" }, {
+set_filetype({
+    name = "gotmpl",
+    pattern = { "*.gotmpl" },
+    ft = "gotmpl",
+})
+set_filetype({
+    name = "templ",
     pattern = { "*.templ" },
-    group = templ_group,
-    command = "set ft=templ",
+    ft = "templ",
 })
 
 -- enable inlay hints on lsp attach

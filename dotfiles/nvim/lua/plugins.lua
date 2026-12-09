@@ -306,4 +306,5 @@ return {
             require("blame").setup()
         end,
     },
+    { "ngynkvn/gotmpl.nvim", opts = {} },
 }
