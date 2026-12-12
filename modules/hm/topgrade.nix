@@ -39,8 +39,8 @@
               "cursor"
               "cursor_agent"
             ];
-            skip_notify = false;
             pre_sudo = false;
+            notify_end = "always";
           };
         };
 
