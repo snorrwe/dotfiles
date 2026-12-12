@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Split_Lazy_restore_in_two_________________________";
+    system.nixos.label = "System_update_2026-12-12__________________________";
   };
 }
