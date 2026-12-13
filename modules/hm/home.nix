@@ -14,7 +14,7 @@
         # Home Manager Settings
         username = "${username}";
         homeDirectory = "/home/${username}";
-        stateVersion = "26.11";
+        stateVersion = "27.05";
         packages = with pkgs; [
           go
           ninja

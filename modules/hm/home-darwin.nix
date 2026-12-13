@@ -10,7 +10,7 @@
       home = {
         username = "${username}";
         homeDirectory = "/Users/${username}";
-        stateVersion = "26.05";
+        stateVersion = "27.05";
         packages = with pkgs; [
           ninja
           cmake

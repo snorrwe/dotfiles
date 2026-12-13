@@ -5,7 +5,7 @@
       defaultBrowser = "app.zen_browser.zen";
     in
     {
-      system.stateVersion = "24.05";
+      system.stateVersion = "27.05";
 
       users.users.${username}.packages = with pkgs; [
         pavucontrol
