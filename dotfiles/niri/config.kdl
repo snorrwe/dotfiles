@@ -9,6 +9,7 @@ spawn-at-startup "md.obsidian.Obsidian"
 spawn-at-startup "org.mozilla.thunderbird_esr"
 spawn-at-startup "com.slack.Slack"
 spawn-at-startup "com.discordapp.Discord"
+spawn-at-startup "org.telegram.desktop"
 
 xwayland-satellite {
     path "xwayland-satellite"
@@ -409,6 +410,8 @@ window-rule {
 window-rule {
     match app-id=r#"^discord$"#
     match app-id=r#"^com.discordapp.Discord$"#
+    match app-id=r#"^telegram$"#
+    match app-id=r#"^org.telegram.desktop$"#
     match app-id=r#"^Slack$"#
     match app-id=r#"^com.slack.Slack$"#
     open-on-workspace "chat"
