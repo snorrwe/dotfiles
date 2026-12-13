@@ -12,7 +12,6 @@
         save="$3"
         path="$4"
         out="$5"
-        export DISPLAY=":0"
         termcmd="wezterm start --always-new-process --class 'wezterm.termfilechooser'"
 
         if [ "$save" = "1" ]; then

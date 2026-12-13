@@ -721,10 +721,6 @@ hotkey-overlay {
     hide-not-bound
 }
 
-environment {
-    DISPLAY ":0"
-}
-
 // Put swaybg inside the overview backdrop.
 layer-rule {
     match namespace="^wallpaper$"

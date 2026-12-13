@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Pin_stateVersion_to_27.05_________________________";
+    system.nixos.label = "Fix_copypaste_in_flatpaks_________________________";
   };
 }
