@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Start_telegram_on_login___________________________";
+    system.nixos.label = "Add_paths_skill___________________________________";
   };
 }
