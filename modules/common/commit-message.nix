@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Clear_multicursor_with_q__________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
