@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "System_update_2026-12-15__________________________";
+    system.nixos.label = "Clear_multicursor_with_q__________________________";
   };
 }
