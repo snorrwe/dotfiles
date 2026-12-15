@@ -54,8 +54,8 @@
           nvim_name = "tailwindcss";
         }
         {
-          package = taplo;
-          nvim_name = "taplo";
+          package = tombi;
+          nvim_name = "tombi";
         }
         {
           package = templ;
