@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Use_tombi_instead_of_taplo________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
