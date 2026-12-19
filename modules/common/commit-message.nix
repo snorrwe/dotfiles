@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Fix_deprecated_on-yank_highlight__________________";
+    system.nixos.label = "Try_to_rebase_merges_in_projects-pull-all_________";
   };
 }
