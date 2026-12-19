@@ -6,7 +6,6 @@
       watchexec
       diffutils
       github-cli
-      git-lfs
       tokei # count LOC
       dysk # show disk usage, nicer default format than df
       hyperfine # cli benchmarking tool
