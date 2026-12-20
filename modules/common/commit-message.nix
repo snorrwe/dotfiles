@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Remove_redundant_package__________________________";
+    system.nixos.label = "System_update_2026-12-20__________________________";
   };
 }
