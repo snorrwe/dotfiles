@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "System_update_2026-12-20__________________________";
+    system.nixos.label = "Revert_ly_tty_workaround__________________________";
   };
 }
