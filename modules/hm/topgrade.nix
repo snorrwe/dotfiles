@@ -30,6 +30,7 @@
               "home_manager"
               "rustup"
               "tailscale"
+              "git_repos"
             ]
             ++ optionals (host != "agent") [
               "pi"
