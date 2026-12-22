@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Disable_git_updates_in_topgrade___________________";
+    system.nixos.label = "Add_missing_nvim-tree_dependency__________________";
   };
 }

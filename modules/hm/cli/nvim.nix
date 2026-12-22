@@ -133,6 +133,7 @@
             python3Packages.pynvim
             ruby
             gcc
+            glib # gio trash command for nvim-tree
           ]
           ++ formatters
           ++ (builtins.map (lsp: lsp.package) lspServers);
