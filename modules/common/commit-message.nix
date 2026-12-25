@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Add_missing_nvim-tree_dependency__________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
