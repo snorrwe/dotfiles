@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Update_nvim_plugins_______________________________";
+    system.nixos.label = "Disable_lazygit_update_message____________________";
   };
 }

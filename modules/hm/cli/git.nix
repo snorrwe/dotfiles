@@ -34,6 +34,7 @@
           enableZshIntegration = true;
           enableNushellIntegration = true;
           settings = {
+            update.method = "never";
             gui = {
               nerdFontsVersion = "3";
             };
