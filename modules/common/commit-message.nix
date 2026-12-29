@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Disable_lazygit_update_message____________________";
+    system.nixos.label = "System_update_2026-12-29__________________________";
   };
 }
