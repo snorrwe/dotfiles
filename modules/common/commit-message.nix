@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "System_update_2026-12-29__________________________";
+    system.nixos.label = "Update_nvim_plugins_______________________________";
   };
 }
