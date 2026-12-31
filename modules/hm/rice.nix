@@ -33,7 +33,7 @@
       gtk = {
         enable = true;
         font.name = "MonaspiceNe Nerd Font";
-        font.package = pkgs.monaspace;
+        font.package = pkgs.nerd-fonts.monaspice;
 
         theme = {
           name = theme;

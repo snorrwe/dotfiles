@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.common = {
-    system.nixos.label = "Default_to_.local_kache_endpoint__________________";
+    system.nixos.label = "Fix_monaspace_font_name___________________________";
   };
 }
