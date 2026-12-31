@@ -49,7 +49,7 @@
         };
         s3Url = lib.mkOption {
           type = lib.types.str;
-          default = "https://s3.snorrwe.org";
+          default = "http://s3.local";
           description = "URL of the Kache S3 endpoint";
         };
         localCacheSize = lib.mkOption {
@@ -59,7 +59,6 @@
         };
       };
       config = {
-        kache.s3Url = lib.mkIf features.enableLocalNetwork "http://s3.local";
         age.secrets.kache-json = lib.mkIf config.kache.enableRemote {
           file = ../_secrets/s3.local.json;
         };
